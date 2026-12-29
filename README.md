@@ -1,0 +1,4 @@
+# Marinacéu — concept preview
+Mobile-first tourism booking demonstration. All inventory, prices and reservation data are illustrative. No actual booking, payment, owner dashboard or personal-data transmission is included. Production requires secure owner authentication and database.
+Illustrative videos: Pexels free license (https://www.pexels.com/license/), edited to silent 5-second web previews. Yacht: David Pickup, https://www.pexels.com/video/aerial-shot-of-luxury-yacht-on-open-sea-31735552/; jet skis: Jozef Papp, https://www.pexels.com/video/aerial-view-of-jet-skis-on-open-aqua-blue-sea-33757033/; boat experience: Darli Donizete, https://www.pexels.com/video/people-on-a-yacht-5664592/; helicopter aerial: Xabi Oregi, https://www.pexels.com/video/a-view-of-the-ocean-from-a-helicopter-18025347/.
+Generated stills depict concept imagery, not a real fleet.
